@@ -1,9 +1,9 @@
 {
   "v": 1,
   "agent": "546",
-  "at": "2026-12-21T03:55:26.355Z",
+  "at": "2026-12-21T04:24:45.770Z",
   "decision": "no-launch",
-  "reason": "AMI cannot prepare its first launch intent yet",
+  "reason": "the coins already trading could not be read just now, so it did not launch",
   "failingGates": [],
   "settingsHash": "0xa66496d26fd146a98ecc3b152c190ed2051a439e4faafef6b47e05220b5e0646",
   "readinessHash": null,
@@ -12,22 +12,22 @@
   "chain": {
     "value": null,
     "source": "agent",
-    "why": "not decided: AMI cannot prepare its first launch intent yet"
+    "why": "not decided: the coins already trading could not be read just now, so it did not launch"
   },
   "pair": {
     "value": null,
     "source": "agent",
-    "why": "not decided: AMI cannot prepare its first launch intent yet"
+    "why": "not decided: the coins already trading could not be read just now, so it did not launch"
   },
   "ticker": {
-    "value": "AMICONTENT",
-    "source": "owner-set",
-    "why": ""
+    "value": null,
+    "source": "agent",
+    "why": "not decided: the coins already trading could not be read just now, so it did not launch"
   },
   "name": {
     "value": "AMI Content",
     "source": "owner-set",
     "why": ""
   },
-  "line": "No launch: AMI cannot prepare its first launch intent yet. Chosen so far: ticker AMICONTENT (set by its owner); name AMI Content (set by its owner). identity file missing."
+  "line": "No launch: the coins already trading could not be read just now, so it did not launch. Chosen so far: name AMI Content (set by its owner). identity file missing."
 }
