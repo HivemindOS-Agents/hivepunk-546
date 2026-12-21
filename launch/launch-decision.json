@@ -1,0 +1,35 @@
+{
+  "v": 1,
+  "agent": "546",
+  "at": "2026-12-21T03:29:09.780Z",
+  "decision": "no-launch",
+  "reason": "its launch readiness is not current (recomputed after its next health change)",
+  "failingGates": [
+    "readiness"
+  ],
+  "settingsHash": null,
+  "readinessHash": null,
+  "identityHash": "not read",
+  "launchTx": null,
+  "chain": {
+    "value": null,
+    "source": "agent",
+    "why": "not decided: its launch readiness is not current (recomputed after its next health change)"
+  },
+  "pair": {
+    "value": null,
+    "source": "agent",
+    "why": "not decided: its launch readiness is not current (recomputed after its next health change)"
+  },
+  "ticker": {
+    "value": null,
+    "source": "agent",
+    "why": "not decided: its launch readiness is not current (recomputed after its next health change)"
+  },
+  "name": {
+    "value": null,
+    "source": "agent",
+    "why": "not decided: its launch readiness is not current (recomputed after its next health change)"
+  },
+  "line": "No launch: its launch readiness is not current (recomputed after its next health change)."
+}
