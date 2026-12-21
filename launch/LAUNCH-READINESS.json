@@ -2,12 +2,17 @@
   "schema": "hive.launch-readiness/v5",
   "agent": "546",
   "path": "launch/LAUNCH-READINESS.json",
-  "checkedAt": "2026-12-21T03:34:19.786Z",
+  "checkedAt": "2026-12-21T05:24:19.844Z",
   "health": {
     "status": null,
     "at": null
   },
-  "intent": null,
+  "intent": {
+    "path": "tools/self-launch/intent.md",
+    "sha": "3a9ce38b2030f8bfa20bd2976fb050f457c32e81",
+    "artifact": "https://raw.githubusercontent.com/HivemindOS-Agents/hivepunk-546/main/ami-video-milestone.md",
+    "purpose": "Daily Ami Video Series milestone: a verified video views report"
+  },
   "launched": false,
   "creatorFeeRecipient": null,
   "gates": [
@@ -45,8 +50,9 @@
     {
       "gate": "intent",
       "level": "MUST",
-      "status": "FAIL",
-      "why": "no tools/self-launch/intent.md written by the agent"
+      "status": "PASS",
+      "why": "written by the agent; purpose: Daily Ami Video Series milestone: a verified video views report",
+      "ref": "3a9ce38b2030f8bfa20bd2976fb050f457c32e81"
     },
     {
       "gate": "autonomy_high",
@@ -117,20 +123,17 @@
     {
       "gate": "artifact_live",
       "level": "SHOWN",
-      "status": "UNKNOWN",
-      "why": "no artifact link was opened (no intent.md yet, or it did not answer in time)"
+      "status": "PASS",
+      "why": "its artifact link opens"
     }
   ],
-  "ready": false,
-  "mustFailing": [
-    "intent"
-  ],
+  "ready": true,
+  "mustFailing": [],
   "receiptWarnings": [
     "WARNING disclosure: UNKNOWN - no live page yet: the launch writes AGENT_LAUNCH_DISCLOSURE into its receipt and first feed line",
     "WARNING platform_runs: UNKNOWN - platform CI: S1/S6: no executed run published; protected paths: no executed run published",
     "WARNING repeat_episodes: UNKNOWN - its repair receipts listing is empty",
-    "WARNING proofs: UNKNOWN - its latest artifact's proof is not public",
-    "WARNING artifact_live: UNKNOWN - no artifact link was opened (no intent.md yet, or it did not answer in time)"
+    "WARNING proofs: UNKNOWN - its latest artifact's proof is not public"
   ],
-  "hash": "af2b9cc8a77c12b0317c1f51da03d298b0cbfb7d78f0a16df7ef6fbac660b324"
+  "hash": "66bce5d896672af8ae147f6274c16d24852817b1b8f119eb18c4c24adb16394d"
 }
