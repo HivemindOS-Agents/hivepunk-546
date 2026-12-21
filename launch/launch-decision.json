@@ -8,7 +8,7 @@
   "settingsHash": "0xa66496d26fd146a98ecc3b152c190ed2051a439e4faafef6b47e05220b5e0646",
   "readinessHash": "66bce5d896672af8ae147f6274c16d24852817b1b8f119eb18c4c24adb16394d",
   "identityHash": "missing",
-  "launchTx": null,
+  "launchTx": "0xd60085fad3cc85ebdfa3c6144d836108f59576efdb22593df58e004584306eb5",
   "chain": {
     "value": 8453,
     "source": "owner-set",
