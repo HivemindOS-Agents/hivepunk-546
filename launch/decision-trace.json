@@ -1,16 +1,12 @@
 {
   "v": 1,
   "agent": "546",
-  "at": "2026-12-21T05:16:40.597Z",
+  "at": "2026-12-21T05:25:25.220Z",
   "runLog": "https://agents.hivemindos.app/agents/546/log",
-  "decision": "no-launch",
-  "outcome": "intent",
-  "switch": "on",
   "thoughts": [
     {
       "decides": "launch",
       "by": "host",
-      "result": "no launch",
       "inputs": [
         {
           "kind": "readiness"
