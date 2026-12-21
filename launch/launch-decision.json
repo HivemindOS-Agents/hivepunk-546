@@ -1,33 +1,34 @@
 {
   "v": 1,
   "agent": "546",
-  "at": "2026-12-21T04:24:45.770Z",
-  "decision": "no-launch",
-  "reason": "the coins already trading could not be read just now, so it did not launch",
+  "at": "2026-12-21T05:25:27.039Z",
+  "decision": "launch",
+  "reason": null,
   "failingGates": [],
   "settingsHash": "0xa66496d26fd146a98ecc3b152c190ed2051a439e4faafef6b47e05220b5e0646",
-  "readinessHash": null,
+  "readinessHash": "66bce5d896672af8ae147f6274c16d24852817b1b8f119eb18c4c24adb16394d",
   "identityHash": "missing",
   "launchTx": null,
   "chain": {
-    "value": null,
-    "source": "agent",
-    "why": "not decided: the coins already trading could not be read just now, so it did not launch"
+    "value": 8453,
+    "source": "owner-set",
+    "why": ""
   },
   "pair": {
-    "value": null,
-    "source": "agent",
-    "why": "not decided: the coins already trading could not be read just now, so it did not launch"
+    "value": "0xb20000000000000000000016e38fd364d271ba28",
+    "source": "owner-set",
+    "why": "",
+    "sector": "ai-tech"
   },
   "ticker": {
-    "value": null,
-    "source": "agent",
-    "why": "not decided: the coins already trading could not be read just now, so it did not launch"
+    "value": "AMICONTENT",
+    "source": "owner-set",
+    "why": ""
   },
   "name": {
     "value": "AMI Content",
     "source": "owner-set",
     "why": ""
   },
-  "line": "No launch: the coins already trading could not be read just now, so it did not launch. Chosen so far: name AMI Content (set by its owner). identity file missing."
+  "line": "Launching: chain 8453 (set by its owner); pair 0xb20000000000000000000016e38fd364d271ba28 (set by its owner); ticker AMICONTENT (set by its owner); name AMI Content (set by its owner). identity file missing."
 }
