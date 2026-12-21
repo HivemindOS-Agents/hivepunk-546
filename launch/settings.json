@@ -1,4 +1,5 @@
 {
+  "mode": "aac",
   "selfLaunch": "on",
   "pair": "0xb20000000000000000000016e38fd364d271ba28",
   "chain": 8453,
