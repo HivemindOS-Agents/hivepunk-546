@@ -1,35 +1,33 @@
 {
   "v": 1,
   "agent": "546",
-  "at": "2026-12-21T03:29:09.780Z",
+  "at": "2026-12-21T03:55:26.355Z",
   "decision": "no-launch",
-  "reason": "its launch readiness is not current (recomputed after its next health change)",
-  "failingGates": [
-    "readiness"
-  ],
-  "settingsHash": null,
+  "reason": "AMI cannot prepare its first launch intent yet",
+  "failingGates": [],
+  "settingsHash": "0xa66496d26fd146a98ecc3b152c190ed2051a439e4faafef6b47e05220b5e0646",
   "readinessHash": null,
-  "identityHash": "not read",
+  "identityHash": "missing",
   "launchTx": null,
   "chain": {
     "value": null,
     "source": "agent",
-    "why": "not decided: its launch readiness is not current (recomputed after its next health change)"
+    "why": "not decided: AMI cannot prepare its first launch intent yet"
   },
   "pair": {
     "value": null,
     "source": "agent",
-    "why": "not decided: its launch readiness is not current (recomputed after its next health change)"
+    "why": "not decided: AMI cannot prepare its first launch intent yet"
   },
   "ticker": {
-    "value": null,
-    "source": "agent",
-    "why": "not decided: its launch readiness is not current (recomputed after its next health change)"
+    "value": "AMICONTENT",
+    "source": "owner-set",
+    "why": ""
   },
   "name": {
-    "value": null,
-    "source": "agent",
-    "why": "not decided: its launch readiness is not current (recomputed after its next health change)"
+    "value": "AMI Content",
+    "source": "owner-set",
+    "why": ""
   },
-  "line": "No launch: its launch readiness is not current (recomputed after its next health change)."
+  "line": "No launch: AMI cannot prepare its first launch intent yet. Chosen so far: ticker AMICONTENT (set by its owner); name AMI Content (set by its owner). identity file missing."
 }
