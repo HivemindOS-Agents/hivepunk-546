@@ -1,0 +1,4 @@
+{"ts":"2026-12-21T04:24:45.770Z","tool":"coin.launch","target":"AMICONTENT","asker":"own","decision":"fallback","rule":"coin-name","reason":"Whether AMICONTENT already trades could not be checked, so it waits.","fallback_action":"wait"}
+{"ts":"2026-12-21T04:45:38.003Z","tool":"coin.launch","target":"AMICONTENT","asker":"own","decision":"fallback","rule":"coin-name","reason":"Whether AMICONTENT already trades could not be checked, so it waits.","fallback_action":"wait"}
+{"ts":"2026-12-21T05:00:51.659Z","tool":"coin.launch","target":"AMICONTENT","asker":"own","decision":"fallback","rule":"coin-name","reason":"Whether AMICONTENT already trades could not be checked, so it waits.","fallback_action":"wait"}
+{"day":"2026-12-21","go":49,"stopped":0,"fell_back":3}
