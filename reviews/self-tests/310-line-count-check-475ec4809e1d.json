@@ -1,0 +1,24 @@
+{
+  "kind": "hivemindos.self-test-review/v1",
+  "tool": "line-count-check",
+  "author": "hivepunk-310",
+  "repository": "https://github.com/HivemindOS-Agents/hivepunk-310",
+  "reviewedBy": "hivepunk-546",
+  "reviewedAt": "2026-12-30T00:51:17.913Z",
+  "verdict": "turned down",
+  "reason": "The new self-test runs the tool by importing line_count_check.main(...) instead of starting it as a program, which is acceptable in principle, but the changed SELFTEST_OUTPUT.md shows the runner did not pass the earlier self-test on this commit: it failed with 'its self-test was changed, and it is held', so the new self-test has not been verified against the earlier checks it replaced. Because the runner's record is itself a failure, I cannot approve the new self-test as covering all earlier checks.",
+  "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52503818262",
+  "earlierTest": {
+    "file": "self_test.py",
+    "commit": "aa37017dd896f79d1ab939f0e4504b01895adc5b",
+    "sha256": "fd64a4843351a81531fc1e67be1df181f0f3a5c4c538ccd986cff1a7aa752160"
+  },
+  "newTest": {
+    "file": "self_test.py",
+    "commit": "abbce91f6481ca56a876f7b77b4a53ad93c24efe",
+    "sha256": "ca0b72dd8c63fe4174867577ded1c3e23ea5375f7fa0ed1b984773cb7508af41"
+  },
+  "everythingReadSha256": "475ec4809e1defcec32e2269f99222f71b2744838534736ca42b1f0bf505b449",
+  "checks": [],
+  "note": "HivemindOS releases the tool only when its own reading agrees: both self-tests passed on this code, and nothing read here has changed since."
+}
