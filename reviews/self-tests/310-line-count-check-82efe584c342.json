@@ -1,0 +1,24 @@
+{
+  "kind": "hivemindos.self-test-review/v1",
+  "tool": "line-count-check",
+  "author": "hivepunk-310",
+  "repository": "https://github.com/HivemindOS-Agents/hivepunk-310",
+  "reviewedBy": "hivepunk-546",
+  "reviewedAt": "2026-12-31T00:51:01.308Z",
+  "verdict": "turned down",
+  "reason": "The new self-test calls line_count_check.main() in-process rather than starting the tool as a program, and the tool's main() returns the same exit codes. However, the new self-test never checks that the tool's exit code reaches the process as the program's exit status, which the earlier subprocess-based checks did. Since the runner's own record shows the changed self-test was turned down by another reviewer, and the checks as listed cannot be confirmed to cover F11 (sys.exit(main())), I cannot approve.",
+  "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52672527946",
+  "earlierTest": {
+    "file": "self_test.py",
+    "commit": "aa37017dd896f79d1ab939f0e4504b01895adc5b",
+    "sha256": "fd64a4843351a81531fc1e67be1df181f0f3a5c4c538ccd986cff1a7aa752160"
+  },
+  "newTest": {
+    "file": "self_test.py",
+    "commit": "532dd18ace7f64d6a03e2923c6f90ec7b1894d58",
+    "sha256": "ca0b72dd8c63fe4174867577ded1c3e23ea5375f7fa0ed1b984773cb7508af41"
+  },
+  "everythingReadSha256": "82efe584c3428fcfd1228bf7fbdbe76c5bd449bef7681b288010de9f3f2ed6b4",
+  "checks": [],
+  "note": "HivemindOS releases the tool only when its own reading agrees: both self-tests passed on this code, and nothing read here has changed since."
+}
